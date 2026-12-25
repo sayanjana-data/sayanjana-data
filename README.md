@@ -8,6 +8,8 @@
 
 - 📘 Plain-English notes on [Microsoft Fabric, Spark, Python and dbt](https://github.com/sayanjana-data/fabric-learning-journal)
 - 🛠️ [Lakehouse pipeline](https://github.com/sayanjana-data/lakehouse-pipeline): bronze, silver and gold layers on live public data, with tests
+- 🌿 [Git handbook](https://github.com/sayanjana-data/git-handbook): lessons, every main command, and how to fix mistakes
+- 🔁 [Azure DevOps Git handbook](https://github.com/sayanjana-data/azure-devops-git-handbook): pull requests, branch policies and pipelines
 - 🎯 Preparing for Microsoft DP-700, Fabric Data Engineer
 - 💬 Questions or corrections? [Open an issue](https://github.com/sayanjana-data/fabric-learning-journal/issues)
 
