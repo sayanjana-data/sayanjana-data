@@ -1,33 +1,27 @@
-<img src="assets/banner.svg" width="100%" alt="Sayan Jana, data engineer. Raw data in, trusted data out. Microsoft Fabric, Spark, SQL, Python.">
+# Hi 👋 I'm a Data Engineer
 
-I move data warehouses to the lakehouse. On this profile I write down what I learn, build small
-projects to test it, and work towards contributing to the open source tools I use.
+### I move data warehouses to the lakehouse and share what I learn along the way.
 
-```sql
-SELECT  focus, goal
-FROM    gold.sayan_jana
-WHERE   status = 'in progress';
+### Read my [Fabric Learning Journal](https://github.com/sayanjana-data/fabric-learning-journal)
 
--- focus             | goal
--- ------------------+--------------------------------------------------
--- certification     | Microsoft DP-700, Fabric Data Engineer
--- learning          | PySpark, dbt and GitHub Actions
--- building next     | bronze-to-gold pipeline on public data, with tests
--- open source       | first documentation fix, then first code fix
-```
+![Profile views](https://komarev.com/ghpvc/?username=sayanjana-data&label=PROFILE+VIEWS&color=0e75b6&style=flat-square)
 
-## Tools I work with and study
+- 📘 Plain-English notes on [Microsoft Fabric, Spark, Python and dbt](https://github.com/sayanjana-data/fabric-learning-journal)
+- 🎯 Preparing for Microsoft DP-700, Fabric Data Engineer
+- 💬 Questions or corrections? [Open an issue](https://github.com/sayanjana-data/fabric-learning-journal/issues)
+
+[![Follow @sayanjana-data](https://img.shields.io/badge/FOLLOW-%40SAYANJANA--DATA-0891B2?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/sayanjana-data)
+
+### What I do
+
+Data engineer working on moving a Synapse data warehouse to Microsoft Fabric.
+
+- Building bronze, silver and gold layers, so raw data becomes data people can trust
+- Working with SQL, Python and Spark on Delta Lake tables
+- Learning dbt, automated testing and GitHub Actions, one concept at a time
+- Building next: a bronze-to-gold pipeline on public data, with tests
+- Working towards my first open source contributions in data engineering tools
+
+### Tools I work with and study
 
 <img src="assets/tools.svg" width="100%" alt="Platform: Microsoft Fabric, OneLake, Azure Synapse. Transform: Apache Spark, SQL, Python. Store and serve: Delta Lake, Lakehouse, Power BI. Ship: Git, GitHub Actions, VS Code.">
-
-## Projects
-
-| Project | What it is | Status |
-|---|---|---|
-| [Fabric learning journal](https://github.com/sayanjana-data/fabric-learning-journal) | Plain-English lessons on Fabric, Spark, Python and dbt | Active |
-| Lakehouse pipeline | Bronze, silver and gold layers on public data, with automated tests | Planned |
-
-## Let's connect
-
-Learning Fabric too, or found a mistake in my notes?
-[Open an issue](https://github.com/sayanjana-data/fabric-learning-journal/issues) and let's work it out.
